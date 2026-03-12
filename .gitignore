@@ -1,0 +1,18 @@
+```
+.env
+token.json
+credentials.json
+wa_session/
+__pycache__/
+*.pyc
+.venv/  # Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+linkedin_token.txt
+*.log
+# Virtual environments
+.venv
